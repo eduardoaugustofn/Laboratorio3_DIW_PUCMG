@@ -310,6 +310,11 @@ begin
 end;
 $$;
 
+-- Permissões das tabelas para usuários logados (o RLS abaixo filtra as linhas).
+-- Necessário quando o projeto foi criado sem "Grant API access to new tables".
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to authenticated;
+
 -- Funções internas não podem ser chamadas direto pelo site.
 revoke execute on function public.notificar_cobranca(uuid, bigint) from public, anon, authenticated;
 revoke execute on function public.encerrar_periodo(bigint) from public, anon;
