@@ -54,7 +54,8 @@
 ---
 
 ## 🔗 Links Úteis
-* 🌐 **Demo Online:** `<link-da-demo>` (ex.: GitHub Pages)
+* 🌐 **Demo Online:** https://eduardoaugustofn.github.io/Laboratorio3_DIW_PUCMG/
+* 🐙 **Repositório:** https://github.com/eduardoaugustofn/Laboratorio3_DIW_PUCMG
   > O site é estático; basta publicar a pasta do projeto com o `js/config.js` preenchido.
 * 📖 **Documentação:** este README + [`database/schema.sql`](database/schema.sql) (comentado)
 * 🗂 **Versões dos diagramas UML:** [`docs/diagramas`](docs/diagramas/README.md) (v1 inicial → v2 final, com as mudanças)
