@@ -1,0 +1,86 @@
+/* Ajustes visuais por cima do Bootstrap 5 */
+:root {
+  --cor-principal: #0b3d6b;
+  --bs-primary: #0b3d6b;
+  --bs-primary-rgb: 11, 61, 107;
+}
+
+body {
+  background-color: #f3f5f8;
+  min-height: 100vh;
+}
+
+/* Esconde o conteúdo até o login ser verificado (evita "piscar" a página) */
+body.carregando main {
+  visibility: hidden;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--cor-principal);
+  --bs-btn-border-color: var(--cor-principal);
+  --bs-btn-hover-bg: #082c4d;
+  --bs-btn-hover-border-color: #082c4d;
+  --bs-btn-active-bg: #082c4d;
+}
+
+.navbar-sistema {
+  background-color: var(--cor-principal);
+}
+
+/* ---------- Tela de login ---------- */
+.pagina-login {
+  background: linear-gradient(135deg, #0b3d6b 0%, #1d6fa5 100%);
+}
+
+.cartao-login {
+  max-width: 420px;
+  width: 100%;
+}
+
+.logo-login {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--cor-principal);
+  color: #fff;
+  font-size: 2rem;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1rem;
+}
+
+/* ---------- Componentes ---------- */
+.card {
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  background-color: #fff;
+  font-weight: 600;
+}
+
+.barra-vagas {
+  height: 6px;
+  min-width: 90px;
+}
+
+.contador {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.nav-tabs .nav-link {
+  color: #495057;
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--cor-principal);
+  font-weight: 600;
+}
