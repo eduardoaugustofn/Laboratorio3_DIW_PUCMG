@@ -407,8 +407,8 @@ Não há `.env`: o site é estático. Preencha [`js/config.js`](js/config.js):
 
 | Variável | Descrição | Onde encontrar |
 | :--- | :--- | :--- |
-| `SUPABASE_URL` | URL do projeto | Supabase > Project Settings > API > Project URL |
-| `SUPABASE_ANON_KEY` | Chave pública (anon) | Supabase > Project Settings > API > `anon` `public` |
+| `SUPABASE_URL` | URL do projeto | Supabase > Project Overview > Project URL |
+| `SUPABASE_ANON_KEY` | Chave pública (publishable ou anon) | Supabase > Project Settings > API Keys > Publishable key |
 
 > A chave `anon` pode ficar no front-end porque o acesso é protegido pelo RLS. **Nunca** use a `service_role` no site.
 
